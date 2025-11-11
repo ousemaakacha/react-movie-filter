@@ -36,6 +36,13 @@ function App() {
           <option value=""></option>
           <option value=""></option>
         </select>
+        <ul>
+          {filteredMovies.map((movie, index) => (
+            <li>
+              <strong>{movie.genre}</strong>
+            </li>
+          ))}
+        </ul>
       </div>
     </>
   );
