@@ -13,6 +13,14 @@ function App() {
   const [selectedGenre, setSelectedGenre] = useState("");
   const [filteredMovies, setFilteredMovies] = useState(movies);
 
+  useEffect(() => {
+    if (selectedGenre === "") {
+      setFilteredMovies(movies);
+    } else {
+      setFilteredMovies(movies.filter((movie) => movie.genre == selectedGenre));
+    }
+  }, [selectedGenre]);
+
   return (
     <>
       <div>
