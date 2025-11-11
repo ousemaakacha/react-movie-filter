@@ -26,7 +26,16 @@ function App() {
       <div>
         <h1>MOVIE FILTER</h1>
 
-        <select></select>
+        <select
+          value={selectedGenre}
+          onChange={(e) => setSelectedGenre(e.target.value)}
+        >
+          <option value=""></option>
+          <option value=""></option>
+          <option value=""></option>
+          <option value=""></option>
+          <option value=""></option>
+        </select>
       </div>
     </>
   );
