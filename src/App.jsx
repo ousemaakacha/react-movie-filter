@@ -14,7 +14,7 @@ function App() {
   const [filteredMovies, setFilteredMovies] = useState(movies);
 
   useEffect(() => {
-    if (selectedGenre === "") {
+    if (selectedGenre == "") {
       setFilteredMovies(movies);
     } else {
       setFilteredMovies(movies.filter((movie) => movie.genre == selectedGenre));
@@ -30,16 +30,16 @@ function App() {
           value={selectedGenre}
           onChange={(e) => setSelectedGenre(e.target.value)}
         >
-          <option value=""></option>
-          <option value=""></option>
-          <option value=""></option>
-          <option value=""></option>
-          <option value=""></option>
+          <option value="">Tutti i Generi</option>
+          <option value="Fantascienza">Fantascienza</option>
+          <option value="Thriller">Thriller</option>
+          <option value="Romantico">Romantico</option>
+          <option value="Azione">Azione</option>
         </select>
         <ul>
           {filteredMovies.map((movie, index) => (
-            <li>
-              <strong>{movie.genre}</strong>
+            <li key={index}>
+              {movie.title} -- <strong>{movie.genre}</strong>
             </li>
           ))}
         </ul>
