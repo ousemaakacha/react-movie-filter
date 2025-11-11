@@ -10,7 +10,18 @@ function App() {
     { title: "Pulp Fiction", genre: "Thriller" },
   ];
 
-  return <></>;
+  const [selectedGenre, setSelectedGenre] = useState("");
+  const [filteredMovies, setFilteredMovies] = useState(movies);
+
+  return (
+    <>
+      <div>
+        <h1>MOVIE FILTER</h1>
+
+        <select></select>
+      </div>
+    </>
+  );
 }
 
 export default App;
